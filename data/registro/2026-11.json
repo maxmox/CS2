@@ -1632,5 +1632,43 @@
   "pm_vol": 373070.309848,
   "justa": 0.335,
   "venceu": null
+ },
+ "1795948200|FUT Esports|Astralis": {
+  "inicio": 1795948200,
+  "visto": 1795944379,
+  "bo": 3,
+  "a": "FUT Esports",
+  "b": "Astralis",
+  "a_liq": "FUT Esports",
+  "b_liq": "Astralis",
+  "n_a": 201,
+  "n_b": 360,
+  "torneio": "PGL Major Singapore 2026",
+  "nosso": 0.731703564403161,
+  "pm_meio": 0.705,
+  "pm_ask": 0.71,
+  "pm_bid": 0.7,
+  "pm_vol": 340244.59904500004,
+  "justa": 0.705,
+  "venceu": null
+ },
+ "1795948200|Imperial|PVISION": {
+  "inicio": 1795948200,
+  "visto": 1795944379,
+  "bo": 3,
+  "a": "Imperial",
+  "b": "PVISION",
+  "a_liq": "Imperial Esports",
+  "b_liq": "PVISION",
+  "n_a": 475,
+  "n_b": 7,
+  "torneio": "PGL Major Singapore 2026",
+  "nosso": 0.6615758045925261,
+  "pm_meio": 0.295,
+  "pm_ask": 0.3,
+  "pm_bid": 0.29,
+  "pm_vol": 307268.93570599996,
+  "justa": 0.295,
+  "venceu": null
  }
 }

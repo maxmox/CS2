@@ -530,5 +530,43 @@
   "pm_vol": 28026.518801000006,
   "justa": 0.685,
   "venceu": null
+ },
+ "1796425200|Los Niños|DISFARÇADOS": {
+  "inicio": 1796425200,
+  "visto": 1796424969,
+  "bo": 3,
+  "a": "Los Niños",
+  "b": "DISFARÇADOS",
+  "a_liq": "Los Niños",
+  "b_liq": "DISFARÇADOS",
+  "n_a": 30,
+  "n_b": 7,
+  "torneio": "Gamers Club Liga Série A Group A",
+  "nosso": 0.6889591214266768,
+  "pm_meio": 0.535,
+  "pm_ask": 0.61,
+  "pm_bid": 0.46,
+  "pm_vol": 0,
+  "justa": 0.535,
+  "venceu": null
+ },
+ "1796425200|MIBR fe|TROPA DO MICHA": {
+  "inicio": 1796425200,
+  "visto": 1796424969,
+  "bo": 3,
+  "a": "MIBR fe",
+  "b": "TROPA DO MICHA",
+  "a_liq": "MIBR Female",
+  "b_liq": null,
+  "n_a": 128,
+  "n_b": 0,
+  "torneio": "Gamers Club Liga Série A Group B",
+  "nosso": null,
+  "pm_meio": 0.13,
+  "pm_ask": 0.15,
+  "pm_bid": 0.11,
+  "pm_vol": 3639.237123,
+  "justa": 0.13,
+  "venceu": null
  }
 }

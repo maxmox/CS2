@@ -568,5 +568,43 @@
   "pm_vol": 3639.237123,
   "justa": 0.13,
   "venceu": null
+ },
+ "1796450400|NIP|Vitality": {
+  "inicio": 1796450400,
+  "visto": 1796443297,
+  "bo": 3,
+  "a": "NIP",
+  "b": "Vitality",
+  "a_liq": "Ninjas in Pyjamas",
+  "b_liq": "Team Vitality",
+  "n_a": 400,
+  "n_b": 459,
+  "torneio": "PGL Major Singapore 2026",
+  "nosso": 0.31775290969150954,
+  "pm_meio": 0.20500000000000002,
+  "pm_ask": 0.21,
+  "pm_bid": 0.2,
+  "pm_vol": 147945.64673799998,
+  "justa": 0.20500000000000004,
+  "venceu": null
+ },
+ "1796450400|Nemiga|Legacy": {
+  "inicio": 1796450400,
+  "visto": 1796443297,
+  "bo": 3,
+  "a": "Nemiga",
+  "b": "Legacy",
+  "a_liq": "Nemiga Gaming",
+  "b_liq": "Legacy",
+  "n_a": 331,
+  "n_b": 427,
+  "torneio": "PGL Major Singapore 2026",
+  "nosso": 0.6937911289492159,
+  "pm_meio": 0.575,
+  "pm_ask": 0.58,
+  "pm_bid": 0.57,
+  "pm_vol": 303252.502438,
+  "justa": 0.575,
+  "venceu": null
  }
 }

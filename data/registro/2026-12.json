@@ -948,5 +948,24 @@
   "pm_vol": 2859.696118,
   "justa": 0.44500000000000006,
   "venceu": null
+ },
+ "1796583600|Infinite|UNiTY esports": {
+  "inicio": 1796583600,
+  "visto": 1796583521,
+  "bo": 3,
+  "a": "Infinite",
+  "b": "UNiTY esports",
+  "a_liq": "INFINITE",
+  "b_liq": "UNiTY esports",
+  "n_a": 107,
+  "n_b": 299,
+  "torneio": "CCT Europe Series #15 Playoffs",
+  "nosso": 0.40488863808614634,
+  "pm_meio": 0.425,
+  "pm_ask": 0.43,
+  "pm_bid": 0.42,
+  "pm_vol": 44183.994566999994,
+  "justa": 0.42500000000000004,
+  "venceu": null
  }
 }

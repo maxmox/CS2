@@ -1271,5 +1271,24 @@
   "pm_vol": 151448.92912800005,
   "justa": 0.495,
   "venceu": null
+ },
+ "1796842800|BORRACHEIROS|ulotota": {
+  "inicio": 1796842800,
+  "visto": 1796842441,
+  "bo": 3,
+  "a": "BORRACHEIROS",
+  "b": "ulotota",
+  "a_liq": "BORRACHEIROS",
+  "b_liq": null,
+  "n_a": 73,
+  "n_b": 0,
+  "torneio": "Gamers Club Liga Série A Playoffs",
+  "nosso": null,
+  "pm_meio": 0.6799999999999999,
+  "pm_ask": 0.71,
+  "pm_bid": 0.65,
+  "pm_vol": 2177.069673,
+  "justa": 0.6799999999999999,
+  "venceu": null
  }
 }

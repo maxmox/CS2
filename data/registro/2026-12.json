@@ -1366,5 +1366,24 @@
   "pm_vol": 1622.677842,
   "justa": 0.545,
   "venceu": null
+ },
+ "1796954400|LAG Gaming|Voca": {
+  "inicio": 1796954400,
+  "visto": 1796951805,
+  "bo": 3,
+  "a": "LAG Gaming",
+  "b": "Voca",
+  "a_liq": null,
+  "b_liq": "Team Voca",
+  "n_a": 0,
+  "n_b": 115,
+  "torneio": "ESL Challenger League North America Cup #4 Playoffs",
+  "nosso": null,
+  "pm_meio": 0.155,
+  "pm_ask": 0.16,
+  "pm_bid": 0.15,
+  "pm_vol": 59619.94480899999,
+  "justa": 0.155,
+  "venceu": null
  }
 }

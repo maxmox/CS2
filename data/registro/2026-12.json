@@ -1385,5 +1385,43 @@
   "pm_vol": 59619.94480899999,
   "justa": 0.155,
   "venceu": null
+ },
+ "1797008400|BIG Academy|Playing Ducks": {
+  "inicio": 1797008400,
+  "visto": 1797007504,
+  "bo": 3,
+  "a": "BIG Academy",
+  "b": "Playing Ducks",
+  "a_liq": "BIG Academy",
+  "b_liq": null,
+  "n_a": 41,
+  "n_b": 0,
+  "torneio": "DACH CS Masters Playoffs",
+  "nosso": null,
+  "pm_meio": 0.8049999999999999,
+  "pm_ask": 0.82,
+  "pm_bid": 0.79,
+  "pm_vol": 5969.516771,
+  "justa": 0.8049999999999999,
+  "venceu": null
+ },
+ "1797012000|Metizport|Donstu Esports": {
+  "inicio": 1797012000,
+  "visto": 1797007504,
+  "bo": 3,
+  "a": "Metizport",
+  "b": "Donstu Esports",
+  "a_liq": "Metizport",
+  "b_liq": "DONSTU Esports",
+  "n_a": 421,
+  "n_b": 189,
+  "torneio": "CCT Europe Playoffs",
+  "nosso": 0.6089037718862207,
+  "pm_meio": 0.765,
+  "pm_ask": 0.77,
+  "pm_bid": 0.76,
+  "pm_vol": 13798.583771,
+  "justa": 0.765,
+  "venceu": null
  }
 }

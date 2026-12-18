@@ -2715,5 +2715,43 @@
   "pm_vol": 127449.093294,
   "justa": 0.155,
   "venceu": null
+ },
+ "1797602400|Lazer Cats|BIG Academy": {
+  "inicio": 1797602400,
+  "visto": 1797597311,
+  "bo": 3,
+  "a": "Lazer Cats",
+  "b": "BIG Academy",
+  "a_liq": "Lazer Cats",
+  "b_liq": "BIG Academy",
+  "n_a": 136,
+  "n_b": 48,
+  "torneio": "Roman Imperium Cup Playoffs",
+  "nosso": 0.6165782342163978,
+  "pm_meio": 0.485,
+  "pm_ask": 0.49,
+  "pm_bid": 0.48,
+  "pm_vol": 21687.980434,
+  "justa": 0.48500000000000004,
+  "venceu": null
+ },
+ "1797602400|THE GRIT|Invicta": {
+  "inicio": 1797602400,
+  "visto": 1797597311,
+  "bo": 3,
+  "a": "THE GRIT",
+  "b": "Invicta",
+  "a_liq": "THE GRIT",
+  "b_liq": "Invicta (Danish team)",
+  "n_a": 2,
+  "n_b": 7,
+  "torneio": "United21 Group D",
+  "nosso": 0.43964896775142287,
+  "pm_meio": 0.365,
+  "pm_ask": 0.38,
+  "pm_bid": 0.35,
+  "pm_vol": 299.027074,
+  "justa": 0.36499999999999994,
+  "venceu": null
  }
 }

@@ -3114,5 +3114,24 @@
   "pm_vol": 9799.272689,
   "justa": 0.795,
   "venceu": null
+ },
+ "1797660000|Lithuania|Romania": {
+  "inicio": 1797660000,
+  "visto": 1797659474,
+  "bo": 3,
+  "a": "Lithuania",
+  "b": "Romania",
+  "a_liq": "Team Lithuania",
+  "b_liq": "Team Romania",
+  "n_a": 27,
+  "n_b": 7,
+  "torneio": "IESF World Championship Playoffs",
+  "nosso": 0.7040245753837849,
+  "pm_meio": 0.425,
+  "pm_ask": 0.43,
+  "pm_bid": 0.42,
+  "pm_vol": 4076.431877,
+  "justa": 0.42500000000000004,
+  "venceu": null
  }
 }

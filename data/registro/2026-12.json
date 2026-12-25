@@ -3836,5 +3836,24 @@
   "pm_vol": 2373.212497,
   "justa": 0.4,
   "venceu": null
+ },
+ "1798185600|Kaleido Gaming|Morningstar": {
+  "inicio": 1798185600,
+  "visto": 1798181875,
+  "bo": 3,
+  "a": "Kaleido Gaming",
+  "b": "Morningstar",
+  "a_liq": "Kaleido Gaming",
+  "b_liq": "Morningstar",
+  "n_a": 51,
+  "n_b": 58,
+  "torneio": "VOID Masters Group A",
+  "nosso": 0.6266685292298928,
+  "pm_meio": 0.63,
+  "pm_ask": 0.64,
+  "pm_bid": 0.62,
+  "pm_vol": 4162.482148,
+  "justa": 0.6299999999999999,
+  "venceu": null
  }
 }

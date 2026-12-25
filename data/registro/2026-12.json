@@ -3855,5 +3855,24 @@
   "pm_vol": 4162.482148,
   "justa": 0.6299999999999999,
   "venceu": null
+ },
+ "1798210800|Team Nemesis|Young27": {
+  "inicio": 1798210800,
+  "visto": 1798209114,
+  "bo": 3,
+  "a": "Team Nemesis",
+  "b": "Young27",
+  "a_liq": "Team Nemesis",
+  "b_liq": "Young27",
+  "n_a": 115,
+  "n_b": 17,
+  "torneio": "CyberClash Season 3",
+  "nosso": 0.8008860028008981,
+  "pm_meio": 0.825,
+  "pm_ask": 0.83,
+  "pm_bid": 0.82,
+  "pm_vol": 17836.807388,
+  "justa": 0.825,
+  "venceu": null
  }
 }

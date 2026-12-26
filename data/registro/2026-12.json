@@ -3874,5 +3874,24 @@
   "pm_vol": 17836.807388,
   "justa": 0.825,
   "venceu": null
+ },
+ "1798261200|5star|Wept Xyloid Melancholy": {
+  "inicio": 1798261200,
+  "visto": 1798258644,
+  "bo": 3,
+  "a": "5star",
+  "b": "Wept Xyloid Melancholy",
+  "a_liq": "5star eSports",
+  "b_liq": "Wept Xyloid Melancholy",
+  "n_a": 205,
+  "n_b": 29,
+  "torneio": "VOID Masters Group B",
+  "nosso": 0.44103338644818807,
+  "pm_meio": 0.475,
+  "pm_ask": 0.48,
+  "pm_bid": 0.47,
+  "pm_vol": 16338.869455,
+  "justa": 0.4749999999999999,
+  "venceu": null
  }
 }

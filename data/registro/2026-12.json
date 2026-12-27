@@ -3950,5 +3950,24 @@
   "pm_vol": 15521.420414,
   "justa": 0.665,
   "venceu": null
+ },
+ "1798376400|LUNTIKI|Team Nemesis": {
+  "inicio": 1798376400,
+  "visto": 1798373077,
+  "bo": 3,
+  "a": "LUNTIKI",
+  "b": "Team Nemesis",
+  "a_liq": "LUNTIKI",
+  "b_liq": "Team Nemesis",
+  "n_a": 16,
+  "n_b": 119,
+  "torneio": "CyberClash Season 3",
+  "nosso": 0.4182829084622962,
+  "pm_meio": 0.365,
+  "pm_ask": 0.37,
+  "pm_bid": 0.36,
+  "pm_vol": 14148.201353,
+  "justa": 0.36499999999999994,
+  "venceu": null
  }
 }

@@ -3931,5 +3931,24 @@
   "pm_vol": 12796.881208,
   "justa": 0.69,
   "venceu": null
+ },
+ "1798350000|Wept Xyloid Melancholy|Beast Gaming": {
+  "inicio": 1798350000,
+  "visto": 1798349783,
+  "bo": 3,
+  "a": "Wept Xyloid Melancholy",
+  "b": "Beast Gaming",
+  "a_liq": "Wept Xyloid Melancholy",
+  "b_liq": "Beast Gaming",
+  "n_a": 31,
+  "n_b": 2,
+  "torneio": "VOID Masters Group B",
+  "nosso": 0.7941175521385864,
+  "pm_meio": 0.665,
+  "pm_ask": 0.67,
+  "pm_bid": 0.66,
+  "pm_vol": 15521.420414,
+  "justa": 0.665,
+  "venceu": null
  }
 }

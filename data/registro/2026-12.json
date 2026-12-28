@@ -3969,5 +3969,24 @@
   "pm_vol": 14148.201353,
   "justa": 0.36499999999999994,
   "venceu": null
+ },
+ "1798426800|5star|Morningstar": {
+  "inicio": 1798426800,
+  "visto": 1798423582,
+  "bo": 3,
+  "a": "5star",
+  "b": "Morningstar",
+  "a_liq": "5star eSports",
+  "b_liq": "Morningstar",
+  "n_a": 207,
+  "n_b": 65,
+  "torneio": "VOID Masters Playoffs",
+  "nosso": 0.514673114594419,
+  "pm_meio": 0.535,
+  "pm_ask": 0.54,
+  "pm_bid": 0.53,
+  "pm_vol": 23676.069542,
+  "justa": 0.535,
+  "venceu": null
  }
 }

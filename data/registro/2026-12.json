@@ -4007,5 +4007,43 @@
   "pm_vol": 7894.750178,
   "justa": 0.525,
   "venceu": null
+ },
+ "1798542000|Esport Academy Copenhagen|OldMix": {
+  "inicio": 1798542000,
+  "visto": 1798541389,
+  "bo": 3,
+  "a": "Esport Academy Copenhagen",
+  "b": "OldMix",
+  "a_liq": "Esport Academy Copenhagen",
+  "b_liq": null,
+  "n_a": 231,
+  "n_b": 0,
+  "torneio": "European Pro League Regular Group D",
+  "nosso": null,
+  "pm_meio": 0.63,
+  "pm_ask": 0.67,
+  "pm_bid": 0.59,
+  "pm_vol": 0,
+  "justa": 0.63,
+  "venceu": null
+ },
+ "1798543800|Prestige Academy|Bad Beavers": {
+  "inicio": 1798543800,
+  "visto": 1798541389,
+  "bo": 3,
+  "a": "Prestige Academy",
+  "b": "Bad Beavers",
+  "a_liq": "Prestige Esport",
+  "b_liq": "Bad Beavers",
+  "n_a": 54,
+  "n_b": 12,
+  "torneio": "United21 Christmas Cup Playoffs",
+  "nosso": 0.6723154940824981,
+  "pm_meio": 0.125,
+  "pm_ask": 0.13,
+  "pm_bid": 0.12,
+  "pm_vol": 798.130985,
+  "justa": 0.125,
+  "venceu": null
  }
 }

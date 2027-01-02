@@ -1,0 +1,21 @@
+{
+ "1798866000|Chinggis Warriors|Avengers": {
+  "inicio": 1798866000,
+  "visto": 1798858819,
+  "bo": 3,
+  "a": "Chinggis Warriors",
+  "b": "Avengers",
+  "a_liq": "Chinggis Warriors",
+  "b_liq": "Avengers (Chinese team)",
+  "n_a": 357,
+  "n_b": 18,
+  "torneio": "Asian Champions League Challenger Playoffs",
+  "nosso": 0.5198161570438369,
+  "pm_meio": 0.535,
+  "pm_ask": 0.54,
+  "pm_bid": 0.53,
+  "pm_vol": 31209.314405,
+  "justa": 0.535,
+  "venceu": null
+ }
+}
